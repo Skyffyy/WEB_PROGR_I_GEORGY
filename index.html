@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Georgy | Mana vietne</title>
+    <title>Georgy | My website</title>
     <style>
         * {
             box-sizing: border-box;
@@ -51,7 +51,7 @@
             margin-bottom: 25px;
         }
 
-        .kartes {
+        .cards {
             list-style: none;
             margin: 0;
             padding: 0;
@@ -60,7 +60,7 @@
             gap: 20px;
         }
 
-        .kartes a {
+        .cards a {
             display: block;
             height: 100%;
             padding: 25px;
@@ -73,13 +73,13 @@
             transition: transform 0.2s, box-shadow 0.2s;
         }
 
-        .kartes a:hover,
-        .kartes a:focus {
+        .cards a:hover,
+        .cards a:focus {
             transform: translateY(-4px);
             box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
         }
 
-        .nosaukums {
+        .card-title {
             display: block;
             font-size: 1.4rem;
             font-weight: bold;
@@ -87,7 +87,7 @@
             margin-bottom: 8px;
         }
 
-        .apraksts {
+        .card-text {
             display: block;
             color: #555555;
         }
@@ -107,35 +107,35 @@
 <body>
     <header>
         <h1>Georgy</h1>
-        <p>Programmēšanas students</p>
+        <p>Programming student</p>
     </header>
 
     <main>
-        <p class="intro">Sveiki! Šeit ir mani darbi. Izvēlies, ko apskatīt:</p>
+        <p class="intro">Hi! Here are my projects. Choose what to view:</p>
 
-        <ul class="kartes">
+        <ul class="cards">
             <li>
                 <a href="vizitkarte/index.html">
-                    <span class="nosaukums">Vizītkarte</span>
-                    <span class="apraksts">Īsa informācija par mani</span>
+                    <span class="card-title">Business card</span>
+                    <span class="card-text">Short info about me</span>
                 </a>
             </li>
             <li>
                 <a href="profils/index.html">
-                    <span class="nosaukums">Profils</span>
-                    <span class="apraksts">Prasmes, galerija un kontaktforma</span>
+                    <span class="card-title">Profile</span>
+                    <span class="card-text">Skills, gallery and contact form</span>
                 </a>
             </li>
             <li>
                 <a href="todo/index.html">
-                    <span class="nosaukums">To-do list</span>
-                    <span class="apraksts">JavaScript: add, mark and delete tasks</span>
+                    <span class="card-title">To-do list</span>
+                    <span class="card-text">JavaScript: add, mark and delete tasks</span>
                 </a>
             </li>
             <li>
                 <a href="hobbies/index.html">
-                    <span class="nosaukums">Hobbies</span>
-                    <span class="apraksts">JavaScript arrays: add, shuffle, sort and delete</span>
+                    <span class="card-title">Hobbies</span>
+                    <span class="card-text">JavaScript arrays: add, shuffle, sort and delete</span>
                 </a>
             </li>
         </ul>
