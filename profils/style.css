@@ -633,3 +633,105 @@ Gallery columns         | auto-fit + minmax         | no           | the column 
 Navigation              | no                        | yes          | needs a different layout (2 columns), not just a smaller one
 Big gallery image       | no                        | yes          | it covers 2x2 cells and does not fit on a narrow screen
 */
+
+/* ===================== Style 5: white with blue accents ===================== */
+/* Overrides colors, font, corners and shadows to match the home page.
+   Layout rules from N2-N8 above stay the same. */
+body {
+    background-color: #ffffff;
+    color: #0f172a;
+    font-family: Inter, system-ui, sans-serif;
+}
+
+header {
+    background-color: #ffffff;
+    color: #0f172a;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+nav a {
+    background-color: #eff6ff;
+    color: #2563eb;
+    border-radius: 10px;
+}
+
+nav a:hover {
+    background-color: #dbeafe;
+}
+
+.button-link {
+    background-color: #2563eb;
+    border-radius: 10px;
+}
+
+.button-link:hover {
+    background-color: #1d4ed8;
+}
+
+main {
+    background-color: transparent;
+    border: none;
+}
+
+section {
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+}
+
+h2 {
+    background-color: transparent;
+    border-left: none;
+    padding-left: 0;
+    color: #0f172a;
+}
+
+.vizitkarte {
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+}
+
+span.highlighted {
+    background-color: #eff6ff;
+    border-color: #bfdbfe;
+    color: #1d4ed8;
+}
+
+th,
+td {
+    border-color: #e2e8f0;
+}
+
+th {
+    background-color: #f1f5f9;
+}
+
+form input,
+form select,
+form textarea {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    font-family: inherit;
+}
+
+form button {
+    background-color: #2563eb;
+    border-radius: 10px;
+}
+
+form button:hover {
+    background-color: #1d4ed8;
+}
+
+aside {
+    background-color: #eff6ff;
+    border-left: none;
+    border-radius: 16px;
+}
+
+footer {
+    background-color: #ffffff;
+    color: #475569;
+    border-top: 1px solid #e2e8f0;
+}
